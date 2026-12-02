@@ -65,7 +65,7 @@ int main() {
 void yyerror(const char *msg) {
     printf("Invalid variable name\n");
 }
-
+```
 
 # Output
 <img width="1600" height="788" alt="screen exp4" src="https://github.com/user-attachments/assets/97c9c0b6-3d80-457f-8e53-6de170cc07be" />
